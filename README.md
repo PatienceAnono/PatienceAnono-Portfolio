@@ -442,12 +442,13 @@ Built on real public data (WHO, KDHS, IATI, Gates Foundation grants) for program
 | 📣 [Ad Campaign Performance Analysis](https://github.com/PatienceAnono/ecommerce-ad-campaign-performance-analysis) | Python · Excel · Power BI | $42.6M revenue on $5.2M spend (8.19x ROAS) across 5 platforms. Conversions, not spend, track revenue |
 | 📊 [E-Commerce Commercial Performance Dashboard](https://github.com/PatienceAnono/Ecommerce-Commercial-Performance-Dashboard) | Power BI · DAX | Four-page executive dashboard: revenue, customers, products, channels, regions and cohort retention |
 | 🕸️ [E-Commerce Web Scraper & ETL](https://github.com/PatienceAnono/Ecommerce-Web-Scraper-ETL) | Python · BeautifulSoup · SQLite | 1,000 products · 16 fields · 50 categories · 0 duplicates |
-| 🔍 [Customer & Marketing Insights (GA)](https://github.com/PatienceAnono/Customer-Marketing-Insights-Analysis) | SQL · Python | Marketing, product and funnel performance on the Google Analytics e-commerce dataset |
-| ☕ [Coffee Sales Dashboard](https://github.com/PatienceAnono/coffee-sales-excel-dashboard) | Excel | Monthly revenue, weekly performance, product demand analysis |
-| 📞 [SyriaTel Customer Churn](https://github.com/PatienceAnono/-SyriaTel-Customer-Churn-Project) | Python | Classifier predicting which telecom customers are about to leave |
-| 🕵️ [Credit Card Fraud Detection](https://github.com/PatienceAnono/Credit-Card-Fraud-Dectection) | Python · XGBoost · Random Forest | Imbalanced-dataset ML classification for fraud identification |
+| 🔍 [Customer & Marketing Insights (GA)](https://github.com/PatienceAnono/Customer-Marketing-Insights-Analysis) | SQL · BigQuery · Python | Display ads earned $37.51 per session, 10x direct traffic, and 86% of sessions never reached a product page |
+| ☕ [Coffee Sales Dashboard](https://github.com/PatienceAnono/coffee-sales-excel-dashboard) | Excel | $46,374 revenue and $16,231 profit over 3 years; Chicago led with 24% of revenue while Seattle trailed at 12% |
+| 📞 [SyriaTel Customer Churn](https://github.com/PatienceAnono/-SyriaTel-Customer-Churn-Project) | Python · Scikit-learn | Customers with 4+ service calls churn at 52%; tuned Random Forest reaches 96.7% accuracy |
+| 🕵️ [Credit Card Fraud Detection](https://github.com/PatienceAnono/Credit-Card-Fraud-Dectection) | Python · SMOTE · Decision Tree | 0.58% fraud rate; final model catches 83% of fraud with 80% precision |
+| 🎬 [Movie Studio Strategy (IMDB)](https://github.com/PatienceAnono/IMDB-Movie-Data-Analysis) | Python · SQLite | Across 1,873 films, Drama returned below average while Mystery and Horror returned over 200% on small budgets |
 | 👩‍💼 [HR Data Analysis](https://github.com/PatienceAnono/HR-DATA-ANALYSIS) | SQL · Power BI | Workforce KPI dashboard covering data cleaning, SQL analysis, BI reporting |
-| 🩺 [Healthcare Data Analysis](https://github.com/PatienceAnono/HEALTH-CARE-DATA-ANALYSIS) | Python | Patient visits, satisfaction & healthcare centre performance |
+| 🩺 [Healthcare Data Analysis](https://github.com/PatienceAnono/HEALTH-CARE-DATA-ANALYSIS) | Python | 45,226 visits across 8 clinics; two centres carry about half of activity and telemedicine more than tripled in four months |
 | 📊 Business Performance Dashboard | Excel · Pivot Tables | Revenue drivers, cost trends and operational KPI monitoring |
 | 🌾 Food Security Monitoring | Tableau | Interactive dashboard: food access, household income, malnutrition |
 
