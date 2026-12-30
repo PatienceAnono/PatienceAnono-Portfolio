@@ -24,6 +24,7 @@
 
 <!-- ── HEADLINE ────────────────────────────────────────────── -->
 <div align="center">
+  <img src="https://raw.githubusercontent.com/PatienceAnono/PatienceAnono-Portfolio/main/patience-anono.jpg" alt="Photo of Patience Anono" width="170" style="border-radius:50%"/>
   <h1>Hi, I'm Patience Anono 👋</h1>
   <h3>Marketing Data Analyst &nbsp;·&nbsp; Marketing Science &nbsp;·&nbsp; Growth & Customer Analytics</h3>
   <p><em>I help businesses turn marketing, customer and revenue data into insights that improve<br/>marketing effectiveness, customer retention and revenue growth.</em></p>
@@ -33,6 +34,7 @@
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-padataanalytics.com-272D78?style=flat-square)](https://www.padataanalytics.com)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Patience_Anono-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/patience-anono/)&nbsp;
+[![CV](https://img.shields.io/badge/📄_Download-My_CV-272D78?style=flat-square)](https://github.com/PatienceAnono/PatienceAnono-Portfolio/blob/main/Patience_Anono_CV.pdf)&nbsp;
 [![Email](https://img.shields.io/badge/Email-hello%40padataanalytics.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:hello@padataanalytics.com)&nbsp;
 [![Location](https://img.shields.io/badge/📍_Nairobi-Kenya-2EC4B6?style=flat-square)](https://www.padataanalytics.com)
 
@@ -516,12 +518,14 @@ Built on real public data (WHO, KDHS, IATI, Gates Foundation grants) for program
 | 🌐 **Portfolio** | [padataanalytics.com](https://www.padataanalytics.com) |
 | 💼 **LinkedIn** | [linkedin.com/in/patience-anono](https://linkedin.com/in/patience-anono/) |
 | 📧 **Email** | [hello@padataanalytics.com](mailto:hello@padataanalytics.com) |
+| 📄 **CV** | [Download my CV (PDF)](https://github.com/PatienceAnono/PatienceAnono-Portfolio/blob/main/Patience_Anono_CV.pdf) |
 | 🐙 **GitHub** | [github.com/PatienceAnono](https://github.com/PatienceAnono) |
 
 <br/>
 
 [![View Portfolio](https://img.shields.io/badge/View_Portfolio-272D78?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.padataanalytics.com)&nbsp;
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/patience-anono/)&nbsp;
+[![Download CV](https://img.shields.io/badge/Download_CV-272D78?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/PatienceAnono/PatienceAnono-Portfolio/blob/main/Patience_Anono_CV.pdf)&nbsp;
 [![Send an Email](https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@padataanalytics.com)
 
 </div>
